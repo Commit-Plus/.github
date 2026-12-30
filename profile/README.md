@@ -13,7 +13,8 @@
   <a href="https://commitplus.app/" target="_blank">Website</a> •
   <a href="https://x.com/commitplus" target="_blank">X</a> •
   <a href="https://github.com/Commit-Plus/commit-plus/releases/latest" target="_blank">Download</a> •
-  <a href="https://docs.commitplus.app/" target="_blank">Documentation</a>
+  <a href="https://docs.commitplus.app/" target="_blank">Documentation</a> •
+  <a href="https://commitplus.app/sponsors" target="_blank">Sponsor</a>
 </p>
 
 ---
@@ -52,6 +53,10 @@
 Download the latest release from [commit-plus/releases](https://github.com/Commit-Plus/commit-plus/releases/latest), or build from source with Xcode 26.2+.
 
 **Requirements:** macOS 26.2+, Git installed on the system.
+
+## Sponsors
+
+Commit+ is free, open source and built by one independent developer. If it is useful to you, you can support its development on [GitHub Sponsors](https://github.com/sponsors/Tranthanh98) or [Ko-fi](https://ko-fi.com/thanhtran2412). Sponsors can have their name or logo listed in the commit-plus README and on the website. See the [sponsors page](https://commitplus.app/sponsors) for details.
 
 ## Contributing
 
